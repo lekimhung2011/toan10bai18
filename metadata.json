@@ -1,0 +1,6 @@
+{
+  "name": "Bài 18: Phương trình quy về phương trình bậc hai",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh Toán 10 (KNTT) Bài 18: Phương trình quy về phương trình bậc hai, trang 25–27. Gồm lý thuyết, phòng thí nghiệm đồ thị, SGK tương tác, luyện tập và gia sư AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
